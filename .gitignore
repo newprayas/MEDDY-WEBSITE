@@ -1,0 +1,15 @@
+.DS_Store
+.build/
+build/
+.dart_tool/
+.gradle/
+.idea/
+node_modules/
+venv/
+dist/
+*.app/
+Pods/
+local.properties
+.env
+.env.*
+.playwright-cli/
